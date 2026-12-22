@@ -1,0 +1,37 @@
+Root_Directory/
+|
+|__ config/
+|   |__ config.json
+|
+|__ data/
+|   |__ input/
+|   |  |__ transcripts.xlsx
+|    |__ output/
+|       |__ output.xlsx
+|
+|
+|__ src/
+|   |
+|   |__ components/
+|   |    |
+|   |    |__ classification.py
+|   |    |__ evaluation.py
+|   |    |__ router.py
+|   |    |__ reporting.py
+|   |
+|   |__ utils/
+|   |   |
+|   |   |__ llm_loader.py
+|   |   |__ data_loader.py
+|   |   |__ config_loader.py
+|   |   |__ export_result.py
+|   |   
+|   |__ pipeline/
+|       |
+|       |__ inference.py
+|       |__ pipeline.py
+|
+|__ .env 
+|__ requirements.txt
+|__ readme
+|__ main.py
