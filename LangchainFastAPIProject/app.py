@@ -39,8 +39,8 @@ async def evaluate_file(file: UploadFile = File(...)):
     # Create temporary paths
     # -----------------------------
 
-    input_path = f"data/{uuid.uuid4()}{file_extension}"
-    output_path = f"data/output_{uuid.uuid4()}.xlsx"
+    input_path = f"data/input/{uuid.uuid4()}{file_extension}"
+    output_path = f"data/output/output_{uuid.uuid4()}.xlsx"
 
     # -----------------------------
     # Save uploaded file
