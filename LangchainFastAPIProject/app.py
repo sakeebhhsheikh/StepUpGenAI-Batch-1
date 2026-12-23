@@ -83,3 +83,6 @@ async def evaluate_file(file: UploadFile = File(...)):
         filename="qa_output.xlsx",
         media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
     )
+
+
+# uvicorn app:app --reload

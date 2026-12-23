@@ -13,3 +13,6 @@ peft
 trl
 unsloth
 "fastapi[standard]"
+faiss-cpu
+langchain-community
+langchain-chroma
